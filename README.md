@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+👋 About Me
+💼 Current Role
+🛠 Tech Stack
+🎯 Current Learning Goals
+🚀 Current Projects
+📫 Contact Links
 <!--
 **puneetkumar-n/puneetkumar-n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
